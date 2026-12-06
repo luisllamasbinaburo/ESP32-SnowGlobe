@@ -51,7 +51,7 @@ The physics (`SnowGlobe`) has no drawing and no hardware code, which is what let
 
 | Device | Status | Notes |
 |---|---|---|
-| M5Stack Core2 | 🟡 compiles, not tested on hardware | Main target, 320x240 |
+| M5Stack Core2 | ✅ tested on hardware | Main target, 320x240 |
 | M5Stack CoreS3 | 🟡 compiles, not tested on hardware | 320x240. Different IMU: the axes may not match, see `TILT_SIGN_X` / `TILT_SIGN_Y` |
 | Boards without IMU (Cardputer...) | ❌ | The snow needs the accelerometer |
 
